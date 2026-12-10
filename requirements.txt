@@ -1,0 +1,5 @@
+# PyObjC (GUI / WKWebView)，系统 Python 已自带，venv 通过 --system-site-packages 复用
+pyobjc-framework-Cocoa
+pyobjc-framework-WebKit
+# 高并发异步下载
+httpx[http2]

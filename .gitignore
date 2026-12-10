@@ -1,0 +1,45 @@
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# Python 缓存与编译产物
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 打包产物（py2app / PyInstaller）
+build/
+dist/
+*.app/
+*.spec
+*.dmg
+*.pkg
+*.exe
+*.msi
+
+# 运行时数据与日志
+*.log
+log.txt
+error.log
+info.txt
+
+# 编辑器 / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 操作系统文件
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
